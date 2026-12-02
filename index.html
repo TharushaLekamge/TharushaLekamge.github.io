@@ -65,14 +65,15 @@ footer{text-align:center;color:var(--mut);font-size:.85rem;margin-top:70px}
 
   <section class="reveal">
     <h2><span>👋</span> About</h2>
-    <p>I'm a Software Engineer based in Colombo, Sri Lanka, focused on backend and full-stack development. I enjoy building scalable SaaS features, automation-heavy backend systems, and practical AI/ML applications that solve real-world problems.</p>
-    <p>Most recently, I worked on backend systems for Poka, a SaaS platform for manufacturing enterprises, building services with Django, FastAPI, PostgreSQL, AWS, DynamoDB, and analytics integrations.</p>
+    <p>I'm a Data Engineer based in Colombo, Sri Lanka, with a backend and full-stack software engineering background. I enjoy building scalable SaaS features, automation-heavy backend systems, and practical AI/ML applications that solve real-world problems.</p>
+    <p>Currently, I'm a Data Engineer on the Integrations team at <a style="color:var(--a)" href="https://petdesk.com">PetDesk</a>, building data pipelines with Apache Airflow and .NET. Before that, I worked on backend systems for Poka, a SaaS platform for manufacturing enterprises, building services with Django, FastAPI, PostgreSQL, AWS, DynamoDB, and analytics integrations.</p>
   </section>
 
   <section class="reveal">
     <h2><span>🛠️</span> What I work with</h2>
     <ul class="skills">
-      <li><b>Backend:</b> Django, FastAPI, Node.js, REST API design, SaaS development</li>
+      <li><b>Data engineering:</b> Apache Airflow, data pipelines, system integrations</li>
+      <li><b>Backend:</b> .NET, Django, FastAPI, Node.js, REST API design, SaaS development</li>
       <li><b>Frontend:</b> React, Next.js, TypeScript, Tailwind CSS, shadcn/ui</li>
       <li><b>Data:</b> PostgreSQL, MySQL, MongoDB, DynamoDB, Redis</li>
       <li><b>Cloud &amp; DevOps:</b> AWS Lambda, SQS, SES, Cognito, CloudWatch, Docker, GitHub Actions, GCP, Vercel</li>
@@ -128,7 +129,7 @@ footer{text-align:center;color:var(--mut);font-size:.85rem;margin-top:70px}
 <script>
 const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const words=['Software Engineer','Backend & Full-stack','Based in Colombo, Sri Lanka','Building with FastAPI, Django & Next.js'];
+const words=['Data Engineer @ PetDesk','Airflow & .NET','Based in Colombo, Sri Lanka','Building with FastAPI, Django & Next.js'];
 const el=document.getElementById('typed');
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
   let w=0,c=0,del=false;
