@@ -16,12 +16,15 @@ h1{font-size:1.8rem;margin:0 0 4px} h2{font-size:1.2rem;margin:32px 0 8px}
 <body>
 <main>
 <h1>Lift Log: Privacy Policy</h1>
-<p class="meta">App: Lift Log (<code>com.ray.liftlog</code>) · Developer: Tharusha Lekamge · Last updated: 31 December 2026</p>
+<p class="meta">App: Lift Log (<code>com.ray.liftlog</code>) · Developer: Tharusha Lekamge · Last updated: 2 January 2027</p>
 
 <p>Lift Log is a personal workout tracker for Android. It has no accounts, no ads and no analytics, and the developer does not run any server that receives your data. This page explains what the app stores, what it reads from other apps, and when anything leaves your phone.</p>
 
 <h2>Data stored on your phone</h2>
-<p>Workouts, sets, exercises, programmes, templates, notes, settings and saved video links are stored in a database inside the app's private storage on your phone. The developer cannot see this data. Uninstalling the app or clearing its storage deletes it.</p>
+<p>Workouts, sets, exercises, programmes, templates, notes, settings, saved video links, and any body weight, body fat and measurements you log are stored in a database inside the app's private storage on your phone. The developer cannot see this data. Uninstalling the app or clearing its storage deletes it.</p>
+
+<h2>Progress photos</h2>
+<p>Adding progress photos is optional. You can take one with your phone's camera app or pick one with Android's photo picker, so Lift Log only receives the pictures you take or choose. It saves its own copy in the app's private storage, with location, camera details and other metadata removed, and keeps the date and pose (front, side and so on) alongside it. Photos are not analysed, and the developer never receives them. They leave your phone only if you export them or turn on photo backup (see below). Deleting a photo in the app, clearing the app's storage or uninstalling removes it from your phone.</p>
 
 <h2>Health Connect (read only)</h2>
 <p>If you choose to connect it, Lift Log reads from Android Health Connect: exercise sessions, heart rate, active and total calories, and distance, including older history if you allow it. This is used to attach your watch's heart rate and calories to the workouts you log and to import runs and other cardio recorded on your watch.</p>
@@ -33,8 +36,8 @@ h1{font-size:1.8rem;margin:0 0 4px} h2{font-size:1.2rem;margin:32px 0 8px}
 </ul>
 
 <h2>Backups you create</h2>
-<p><b>File export:</b> you can export your data as a JSON backup or CSV file and choose where to save it. The app does not control where that file goes afterwards.</p>
-<p><b>Google Drive backup (optional):</b> if you sign in with Google in Settings, the app can upload a backup to its private application data folder in your own Google Drive and restore it from there. It requests only the <code>drive.appdata</code> permission, which gives access to that hidden app folder and not to your other Drive files. The backup goes directly from your phone to your Google account; the developer never receives it. Google's own privacy policy applies to data stored in Drive. You can delete the backups or revoke the app's access in your Google Account settings.</p>
+<p><b>File export:</b> you can export your data as a JSON backup, a ZIP backup that includes your progress photos, or a CSV file of your workouts, and choose where to save it. A JSON or ZIP backup includes your body measurements. The app does not control where that file goes afterwards.</p>
+<p><b>Google Drive backup (optional):</b> if you sign in with Google in Settings, the app can upload a backup to its private application data folder in your own Google Drive and restore it from there. It requests only the <code>drive.appdata</code> permission, which gives access to that hidden app folder and not to your other Drive files. The backup goes directly from your phone to your Google account; the developer never receives it. The backup includes your body measurements. Progress photos are uploaded to the same folder only if you turn on "Include progress photos". A photo you delete in the app is removed from Drive at a later backup, once none of the backups kept there lists it. If you turn photo backup off, you can delete the photos already in Drive. Google's own privacy policy applies to data stored in Drive. You can delete the backups or revoke the app's access in your Google Account settings.</p>
 
 <h2>Watch (Wear OS)</h2>
 <p>If you use the Lift Log watch app, workout status and commands are exchanged between your phone and watch over Google's Wearable Data Layer. This stays between your own devices.</p>
